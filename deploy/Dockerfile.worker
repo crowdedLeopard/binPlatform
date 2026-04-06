@@ -17,7 +17,7 @@ RUN npm prune --production
 
 # Stage 2: Runtime with Playwright
 # Pin digest for reproducibility — update quarterly
-FROM mcr.microsoft.com/playwright:v1.42.0-jammy@sha256:6513f5f6f85ba7bb7c8b0b8c0b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b AS runtime
+FROM mcr.microsoft.com/playwright:v1.59.1-jammy@sha256:8a0360d39d1973be506dd59002904a774f6d697d4946c94063b3fd006461c8ff AS runtime
 
 # Build arguments for labeling
 ARG BUILD_DATE
